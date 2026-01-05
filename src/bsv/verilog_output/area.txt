@@ -1,0 +1,17 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52+63 (git sha1 7f7ad87b7, aarch64-apple-darwin23.5-clang++ 18.1.8 -fPIC -O3)
+
+-- Running command `
+  read_verilog -DNO_BSV_MEM_INIT *.v;
+  synth_xilinx -top mkCOP;
+  stat
+' --
+
+1. Executing Verilog-2005 frontend: BRAM1Load.v
+Parsing Verilog input from `BRAM1Load.v' to AST representation.
+Warning: Encountered `translate_off' comment! Such legacy hot comments are supported by Yosys, but are not part of any formal language specification. Using a portable and standards-compliant construct such as `ifdef is recommended!
